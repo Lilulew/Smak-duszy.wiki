@@ -1,7 +1,6 @@
 Medycyna energetyczna to holistyczne podejście do zdrowia
-Orzech dębu
- 
 
+ 
 1. Czym jest medycyna energetyczna?
 Medycyna energetyczna to szeroka dziedzina praktyk i terapii, które zakładają istnienie pola energetycznego przenikającego ludzkie ciało i otoczenie. Według tych założeń, energia życiowa (zwana różnie: prana w tradycji indyjskiej, chi lub qi w medycynie chińskiej) jest podstawą życia i zdrowia. Choroby i dysfunkcje mają związek z zaburzeniami przepływu tej energii. Medycyna energetyczna skupia się na diagnozowaniu i harmonizowaniu tego pola, co ma przywrócić zdrowie i dobrostan.
 
